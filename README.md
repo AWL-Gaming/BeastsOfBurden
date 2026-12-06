@@ -1,8 +1,10 @@
 # Beasts of Burden
 
-**AWL Gaming maintained compatibility fork for current Valheim releases.**
+**> **Maintenance has returned upstream.** For new installs, use [Beasts of Burden 1.1.0 or later by clevel on Thunderstore](https://thunderstore.io/c/valheim/p/clevel/BeastsOfBurden/). AWL releases remain available for existing modpacks that pin them.
+>
+> When migrating, replace the AWL package on the server and clients, keep your configuration, and do not load both builds together.**
 
-Beasts of Burden was originally created by **jcleveland**. AWL Gaming maintains this fork because the original 1.0.4 release no longer works with the current Valheim 1.0 API. AWL Gaming does not claim authorship of the upstream implementation or gameplay design.
+Beasts of Burden was originally created by **jcleveland**. AWL Gaming originally maintained this fork because the original 1.0.4 release no longer works with the current Valheim 1.0 API. AWL Gaming does not claim authorship of the upstream implementation or gameplay design.
 
 ## What it does
 
@@ -40,7 +42,7 @@ Support is optional and is for AWL's compatibility, testing, packaging, and main
 - Original source: https://github.com/jcleveland/clevels-valheim-mods/tree/master/BeastsOfBurden
 - Original Thunderstore package: https://thunderstore.io/c/valheim/p/clevel/BeastsOfBurden/
 
-The upstream repository did not contain a license file or an explicit redistribution/derivative-work grant when this maintenance fork was prepared. `NOTICE.md` records that status transparently. AWL Gaming does not claim that the absence of a license grants rights.
+Upstream 1.1.0 is published under the [MIT License](https://github.com/jcleveland/clevels-valheim-mods/blob/master/LICENSE). See the [original announcement](https://github.com/AWL-Gaming/BeastsOfBurden/issues/6) and NOTICE.md.
 
 ## Source and build
 
